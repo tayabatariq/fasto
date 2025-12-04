@@ -3,7 +3,7 @@ import { RiTruckLine, RiTimerLine, RiDashboardLine } from "react-icons/ri";
 
 const FeaturesSection = () => {
   return (
-    <section className="py-20 bg-gray-50">
+    <section className="py-16 bg-gray-50">
       <div className="max-w-7xl mx-auto px-6 grid md:grid-cols-3 gap-8">
 
         {/* Card 1 - Free Shipping */}
